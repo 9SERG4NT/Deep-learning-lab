@@ -1,3 +1,6 @@
+# Name : Sumukh Chourasia
+# PRN  : 23070521155
+
 """
 Practical 6: Handwritten Digit Recognition using CNN
 ====================================================

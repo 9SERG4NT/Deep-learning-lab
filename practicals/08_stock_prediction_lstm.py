@@ -1,3 +1,6 @@
+# Name : Sumukh Chourasia
+# PRN  : 23070521155
+
 """
 Practical 8: Stock Market Prediction using Recurrent Neural Networks
 ====================================================================

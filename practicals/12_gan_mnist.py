@@ -1,3 +1,6 @@
+# Name : Sumukh Chourasia
+# PRN  : 23070521155
+
 """
 Practical 12: Generative Adversarial Network (GAN)
 ==================================================
