@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.h5
+*.keras
+*.ckpt
+.ipynb_checkpoints/
+data/**
+!data/.gitkeep
