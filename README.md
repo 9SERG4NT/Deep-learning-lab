@@ -64,3 +64,7 @@ Run only practicals 7–12:
 ```bash
 python run_all.py --from 7
 ```
+
+## Colab notebook
+
+[`notebooks/deep_learning_practical.ipynb`](notebooks/deep_learning_practical.ipynb) contains all 12 practicals executed on Google Colab (T4 GPU), with their console outputs saved.
