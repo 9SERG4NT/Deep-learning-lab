@@ -71,17 +71,17 @@ All 12 practicals were executed on Google Colab (T4 GPU). Each practical has its
 
 | # | Notebook |
 |---|---|
-| 1 | [`notebooks\01_intro_to_dl_frameworks.ipynb`](notebooks\01_intro_to_dl_frameworks.ipynb) |
-| 2 | [`notebooks\02_housing_price_prediction.ipynb`](notebooks\02_housing_price_prediction.ipynb) |
-| 3 | [`notebooks\03_classification_dffn.ipynb`](notebooks\03_classification_dffn.ipynb) |
-| 4 | [`notebooks\04_regularization_techniques.ipynb`](notebooks\04_regularization_techniques.ipynb) |
-| 5 | [`notebooks\05_hyperparameter_tuning.ipynb`](notebooks\05_hyperparameter_tuning.ipynb) |
-| 6 | [`notebooks\06_mnist_cnn.ipynb`](notebooks\06_mnist_cnn.ipynb) |
-| 7 | [`notebooks\07_dog_breed_transfer_learning.ipynb`](notebooks\07_dog_breed_transfer_learning.ipynb) |
-| 8 | [`notebooks\08_stock_prediction_lstm.ipynb`](notebooks\08_stock_prediction_lstm.ipynb) |
-| 9 | [`notebooks\09_slot_filling_rnn.ipynb`](notebooks\09_slot_filling_rnn.ipynb) |
-| 10 | [`notebooks\10_credit_card_fraud_detection.ipynb`](notebooks\10_credit_card_fraud_detection.ipynb) |
-| 11 | [`notebooks\11_conv_autoencoder_mnist.ipynb`](notebooks\11_conv_autoencoder_mnist.ipynb) |
-| 12 | [`notebooks\12_gan_mnist.ipynb`](notebooks\12_gan_mnist.ipynb) |
+| 1 | [`notebooks/01_intro_to_dl_frameworks.ipynb`](notebooks/01_intro_to_dl_frameworks.ipynb) |
+| 2 | [`notebooks/02_housing_price_prediction.ipynb`](notebooks/02_housing_price_prediction.ipynb) |
+| 3 | [`notebooks/03_classification_dffn.ipynb`](notebooks/03_classification_dffn.ipynb) |
+| 4 | [`notebooks/04_regularization_techniques.ipynb`](notebooks/04_regularization_techniques.ipynb) |
+| 5 | [`notebooks/05_hyperparameter_tuning.ipynb`](notebooks/05_hyperparameter_tuning.ipynb) |
+| 6 | [`notebooks/06_mnist_cnn.ipynb`](notebooks/06_mnist_cnn.ipynb) |
+| 7 | [`notebooks/07_dog_breed_transfer_learning.ipynb`](notebooks/07_dog_breed_transfer_learning.ipynb) |
+| 8 | [`notebooks/08_stock_prediction_lstm.ipynb`](notebooks/08_stock_prediction_lstm.ipynb) |
+| 9 | [`notebooks/09_slot_filling_rnn.ipynb`](notebooks/09_slot_filling_rnn.ipynb) |
+| 10 | [`notebooks/10_credit_card_fraud_detection.ipynb`](notebooks/10_credit_card_fraud_detection.ipynb) |
+| 11 | [`notebooks/11_conv_autoencoder_mnist.ipynb`](notebooks/11_conv_autoencoder_mnist.ipynb) |
+| 12 | [`notebooks/12_gan_mnist.ipynb`](notebooks/12_gan_mnist.ipynb) |
 
 The original combined run is in [`notebooks/deep_learning_practical.ipynb`](notebooks/deep_learning_practical.ipynb).
